@@ -1,19 +1,4 @@
-# ERMAC Properties Limited
 
-A mobile-first Next.js home page for ERMAC Properties Limited, a Nairobi-based property consultancy, management, valuation and land services company.
+## SEO and social previews
 
-## Run locally
-
-```bash
-npm install
-npm run dev
-```
-
-## Content notes
-
-- Visible location is intentionally shown as Nairobi, Kenya; no street address or landmark has been invented.
-- Contact details are based on the supplied brief: +254 790 249951 and ermacproperties@gmail.com.
-- Opening hours are supplied as Monday–Friday, 8:00 AM–5:00 PM, Saturday by appointment, and should be confirmed by the owner before launch.
-- Property cards and generic feedback are sample content and must be replaced with verified inventory and real testimonials.
-- Property photography uses remote Unsplash image URLs; replace with licensed ERMAC photography when available.
-- The supplied logo is retained at `public/ermac-logo.png`.
+The app includes canonical metadata, Open Graph and Twitter/X card metadata, a branded 1200×630 share image at `/opengraph-image`, plus `/robots.txt` and `/sitemap.xml` routes. Set `NEXT_PUBLIC_SITE_URL` in Vercel to the exact public deployment or custom domain before launch so shared links use the correct canonical and image URLs.
